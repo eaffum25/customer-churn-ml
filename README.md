@@ -6,11 +6,7 @@ An end-to-end machine learning system that predicts which telecom customers are 
 
 
 
-> \*\*Live Demo:\*\* \_\[Add your Streamlit Community Cloud URL here after deploying]\_
-
-
-
-!\[Streamlit App Preview](images/app\_demo.png)
+> \*\*Live Demo:\*\* https://customer-churn-ml-sz9dampkhwcfrglmuhupcs.streamlit.app/
 
 
 
@@ -106,11 +102,11 @@ customer-churn-ml/
 
 ├── images/
 
-│   └── shap\_summary.png    # Global SHAP summary plot (+ optional app\_demo.png)
+│   └── shap\_summary.png    # Global SHAP summary plot
 
-├── 01\_eda.ipynb            # Exploratory data analysis \& cleaning
+├── notebook\_01.ipynb       # Exploratory data analysis \& cleaning
 
-├── 02\_modeling.ipynb       # Model comparison, threshold tuning \& SHAP
+├── notebook\_02.ipynb       # Model comparison, threshold tuning \& SHAP
 
 ├── requirements.txt
 
@@ -124,7 +120,7 @@ customer-churn-ml/
 
 ```bash
 
-git clone \[https://github.com/](https://github.com/)<your-username>/customer-churn-ml.git
+git clone \[https://github.com/eaffum25/customer-churn-ml.git](https://github.com/eaffum25/customer-churn-ml.git)
 
 cd customer-churn-ml
 
